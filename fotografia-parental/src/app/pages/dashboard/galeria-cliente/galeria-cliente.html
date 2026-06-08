@@ -1,0 +1,47 @@
+<section class="gallery-dashboard">
+  <!-- Cabecera de bienvenida al cliente -->
+  <div class="dashboard-header">
+    <div>
+      <h1>Bienvenida, Familia Pérez 🤍</h1>
+      <p class="session-info">Sesión: <strong>Primeros Pasos (Newborn)</strong> — 7 de Junio de 2026</p>
+    </div>
+    <button class="btn-download-all" (click)="downloadAll()">📥 Descargar Todo (.ZIP)</button>
+  </div>
+
+  <!-- Rejilla de fotos de su sesión -->
+  <div class="gallery-grid">
+    
+    <!-- Foto 1 -->
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1519689680058-324335c77ebd?q=80&w=500" alt="Foto 1">
+      <div class="item-actions">
+        <button class="btn-fav" (click)="toggleFavorite(1)">❤️ Seleccionada</button>
+      </div>
+    </div>
+
+    <!-- Foto 2 -->
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1544161513-0179fe746fd5?q=80&w=500" alt="Foto 2">
+      <div class="item-actions">
+        <button class="btn-fav" (click)="toggleFavorite(2)">🤍 Elegir para Álbum</button>
+      </div>
+    </div>
+
+    <!-- Foto 3 -->
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?q=80&w=500" alt="Foto 3">
+      <div class="item-actions">
+        <button class="btn-fav" (click)="toggleFavorite(3)">🤍 Elegir para Álbum</button>
+      </div>
+    </div>
+
+    <!-- Foto 4 -->
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1556244573-c3686c0f0e78?q=80&w=500" alt="Foto 4">
+      <div class="item-actions">
+        <button class="btn-fav" (click)="toggleFavorite(4)">🤍 Elegir para Álbum</button>
+      </div>
+    </div>
+
+  </div>
+</section>

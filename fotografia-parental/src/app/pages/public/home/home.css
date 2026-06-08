@@ -1,0 +1,119 @@
+/* Sección de Bienvenida */
+.hero {
+  background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.85)), url('https://images.unsplash.com/photo-1596464716127-f2a82984de30?q=80&w=1200') no-repeat center center/cover;
+  padding: 8rem 5%;
+  text-align: center;
+}
+
+.hero-content max-width {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 2.5rem;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.btn {
+  padding: 0.8rem 2rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn.primary {
+  background-color: #d4a373;
+  color: white;
+}
+
+.btn.primary:hover {
+  background-color: #bfa38a;
+}
+
+.btn.secondary {
+  border: 2px solid #2c3e50;
+  color: #2c3e50;
+}
+
+.btn.secondary:hover {
+  background-color: #2c3e50;
+  color: white;
+}
+
+/* Galería de muestras */
+.portfolio-preview {
+  padding: 5rem 5%;
+  text-align: center;
+  background-color: #faf7f2;
+}
+
+.portfolio-preview h2 {
+  font-size: 2.2rem;
+  color: #2c3e50;
+}
+
+.portfolio-preview .subtitle {
+  color: #888;
+  margin-bottom: 3rem;
+}
+
+.grid-portfolio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.photo-card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  height: 400px;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.photo-card:hover img {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.6));
+  display: flex;
+  align-items: flex-end;
+  padding: 2rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.photo-card:hover final .overlay, .overlay {
+  opacity: 1;
+}
+
+.overlay h3 {
+  color: white;
+  font-size: 1.5rem;
+  margin: 0;
+}
